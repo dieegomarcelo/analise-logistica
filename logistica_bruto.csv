@@ -1,0 +1,513 @@
+ID_Pedido,Data_Pedido,Data_Entrega_Prevista,Data_Entrega_Real,Transportadora,Regiao,Categoria,Peso_kg,Valor_R$,Status
+PED0305,2024-02-24,2024-02-28,2024-03-12,LogFast,,Móveis,1.56,1164.42,Extraviado
+PED0496,2024-04-08,2024-04-11,2024-04-18,LogFast,Sudeste,Vestuário,24.9,,Extraviado
+PED0440,2024-02-16,2024-02-21,2024-02-28,LogFast,Nordeste,Alimentos,39.57,858.41,ATRASADO
+PED0154,2024-10-31,2024-11-05,2024-11-17,TransBrasil ,Nordeste,Farmácia,19.3,2593.49,entregue
+PED0498,2024-04-08,2024-04-10,2024-04-25,TransBrasil,Sudeste,Alimentos,,2832.07,ATRASADO
+PED0132,2024-01-17,2024-01-23,2024-02-03,LogFast,Nordeste,Alimentos,22.7,2755.49,entregue
+PED0205,2024-07-11,2024-07-15,2024-07-15,TransBrasil,Centro-Oeste,Farmácia,44.71,2128.29,Extraviado
+PED0100,2024-12-20,2024-12-29,2025-01-07,TransBrasil,Sudeste,Alimentos,30.32,2475.91,entregue
+PED0326,2024-07-17,2024-07-19,2024-08-03,EntregaJá,Sul,Eletrônicos,36.63,1586.12,entregue
+PED0248,2024-10-04,2024-10-06,2024-10-15,SpeedLog,Sul,Farmácia,19.75,1557.22,Entregue no Prazo
+PED0362,2024-01-04,2024-01-13,2024-01-18,LogFast,Centro-Oeste,Vestuário,2.16,161.7,Entregue no Prazo
+PED0353,2024-08-26,2024-09-04,2024-09-09,LogFast,Nordeste,Alimentos,9.58,2755.93,Atrasado
+PED0290,2024-05-11,2024-05-18,2024-05-16,SpeedLog,Centro-Oeste,Farmácia,32.67,1638.39,Atrasado
+PED0085,2024-02-16,2024-02-26,2024-03-07,SpeedLog,Norte,Farmácia,32.77,998.5,Entregue
+PED0011,2024-04-18,2024-04-28,2024-05-02,LogFast,Norte,Farmácia,22.85,,Extraviado
+PED0325,2024-05-06,2024-05-16,2024-05-23,EntregaJá,Nordeste,Vestuário,18.09,941.86,Entregue
+PED0079,2024-02-26,2024-03-03,2024-03-16,TransBrasil ,Centro-Oeste,Eletrônicos,0.88,-939.19,entregue
+PED0031,2024-08-14,2024-08-24,2024-09-04,TransBrasil,Norte,Vestuário,37.71,2527.6,ATRASADO
+PED0185,2024-03-17,2024-03-21,2024-03-20,TransBrasil,Sul,Vestuário,12.79,2751.77,entregue
+PED0196,2024-01-10,2024-01-18,2024-01-27,SpeedLog,Nordeste,Alimentos,13.89,,Entregue no Prazo
+PED0223,2024-06-20,2024-06-23,2024-06-28,EntregaJá,Nordeste,Vestuário,13.4,917.45,entregue
+PED0210,2024-01-18,2024-01-28,2024-02-11,TransBrasil,Norte,Móveis,47.48,543.14,Entregue
+PED0282,2024-02-29,2024-03-06,2024-03-06,SpeedLog,Nordeste,Alimentos,,1573.69,Atrasado
+PED0209,2024-10-04,2024-10-12,2024-10-17,transbrasil,Norte,Farmácia,34.51,2812.27,Entregue no Prazo
+PED0125,2024-06-20,2024-06-26,2024-07-08,LogFast,Centro-Oeste,Alimentos,14.01,-2436.0,Entregue
+PED0251,2024-03-19,2024-03-26,2024-03-25,LogFast,Centro-Oeste,Farmácia,18.23,2362.89,ATRASADO
+PED0077,2024-06-07,2024-06-14,2024-06-23,TransBrasil,Sudeste,Móveis,37.18,2916.84,entregue
+PED0381,2024-04-13,2024-04-21,2024-04-29,LogFast,Sul,Vestuário,41.9,2389.65,Entregue no Prazo
+PED0343,2024-05-24,2024-05-30,2024-05-30,EntregaJá,Sudeste,Vestuário,17.4,,Entregue
+PED0324,2024-01-10,2024-01-16,2024-01-26,LogFast,Nordeste,Alimentos,43.41,1618.1,Entregue
+PED0245,2024-06-02,2024-06-12,2024-06-20,LogFast,Sul,Móveis,31.4,907.21,Atrasado
+PED0332,2024-10-19,2024-10-29,2024-11-12,LogFast,Sudeste,Alimentos,23.12,2639.41,Entregue no Prazo
+PED0141,2024-08-28,2024-09-04,2024-09-08,EntregaJá ,Sul,Eletrônicos,13.41,2807.54,Atrasado
+PED0010,2024-05-02,2024-05-04,2024-05-09,TransBrasil,Sudeste,Farmácia,38.41,428.75,ATRASADO
+PED0073,2024-11-01,2024-11-11,2024-11-18,SpeedLog,Centro-Oeste,Móveis,21.79,2669.87,Entregue
+PED0399,2024-11-26,2024-12-03,2024-12-16,TransBrasil,Norte,Alimentos,15.55,439.27,Entregue no Prazo
+PED0485,2024-03-04,2024-03-14,2024-03-14,LogFast,Centro-Oeste,Farmácia,9.88,-1453.72,Entregue
+PED0226,2024-02-15,2024-02-19,2024-03-01,LogFast,Norte,Eletrônicos,2.37,,ATRASADO
+PED0074,2024-06-09,2024-06-15,2024-06-24,LogFast,Sudeste,Eletrônicos,21.88,2246.54,Entregue
+PED0178,2024-11-07,2024-11-13,2024-11-11,LogFast,Sul,Alimentos,15.13,210.98,Entregue no Prazo
+PED0424,2024-10-03,2024-10-13,2024-10-11,TransBrasil,Norte,Alimentos,16.07,,Entregue
+PED0069,2024-01-11,2024-01-13,2024-01-21,LogFast,Sudeste,Farmácia,10.75,-687.06,Atrasado
+PED0156,2024-04-12,2024-04-22,2024-04-25,LogFast ,Sul,Alimentos,39.99,2502.28,ATRASADO
+PED0056,2024-01-23,2024-01-30,2024-02-12,LogFast,Norte,Eletrônicos,6.75,2897.79,Entregue
+PED0404,2024-09-26,2024-10-01,2024-10-07,logfast,Sudeste,Farmácia,20.02,1496.87,ATRASADO
+PED0299,2024-04-03,2024-04-07,2024-04-14,TransBrasil,Centro-Oeste,Alimentos,,107.22,Atrasado
+PED0078,2024-06-08,2024-06-15,2024-06-15,TransBrasil,Sudeste,Vestuário,22.43,1300.84,Entregue
+PED0044,2024-05-31,2024-06-05,2024-06-14,LogFast,Nordeste,Eletrônicos,48.73,1682.41,Entregue
+PED0318,2024-02-16,2024-02-21,2024-03-03,EntregaJá,Sudeste,Alimentos,28.79,195.47,Extraviado
+PED0474,2024-09-23,2024-09-29,2024-10-10,SpeedLog,Nordeste,Vestuário,0.89,875.35,Atrasado
+PED0091,2024-04-09,2024-04-16,2024-04-28,SpeedLog,Centro-Oeste,Alimentos,48.33,2459.83,Entregue no Prazo
+PED0239,2024-08-23,2024-09-01,2024-09-13,TransBrasil,Norte,Eletrônicos,5.58,,Entregue
+PED0483,2024-10-20,2024-10-26,2024-11-07,EntregaJá,Sul,Farmácia,32.0,2296.95,Entregue
+PED0064,2024-05-19,2024-05-23,2024-05-29,SpeedLog,Sudeste,Alimentos,48.16,465.23,Extraviado
+PED0456,2024-09-08,2024-09-16,2024-09-23,LogFast,Nordeste,Farmácia,10.39,1364.06,Entregue
+PED0071,2024-02-28,2024-03-02,2024-03-15,SpeedLog,Norte,Farmácia,11.47,1864.57,Entregue
+PED0003,2024-11-05,2024-11-11,2024-11-10,LogFast,Sudeste,Farmácia,15.01,1904.49,entregue
+PED0288,2024-04-30,2024-05-10,2024-05-21,SpeedLog,Norte,Eletrônicos,9.24,1523.81,Entregue
+PED0342,2024-11-08,2024-11-13,,logfast ,Sul,Farmácia,49.95,1271.42,Entregue
+PED0138,2024-10-14,2024-10-22,2024-11-02,TransBrasil,Sul,Vestuário,32.51,2770.57,Atrasado
+PED0250,2024-12-15,2024-12-18,2024-12-21,LogFast,Norte,Vestuário,28.05,433.7,Entregue
+PED0195,2024-11-10,2024-11-15,2024-11-22,SpeedLog,Sudeste,Vestuário,19.46,1286.74,Entregue
+PED0173,2024-12-15,2024-12-17,2024-12-16,TransBrasil,Sudeste,Móveis,22.34,51.99,Entregue
+PED0083,2024-03-15,2024-03-21,2024-03-25,LogFast,Sul,Alimentos,23.47,1713.02,Entregue
+PED0452,2024-02-17,2024-02-22,2024-02-29,LogFast,Centro-Oeste,Farmácia,,2994.11,Atrasado
+PED0319,2024-03-10,2024-03-19,2024-04-03,LogFast,Centro-Oeste,Farmácia,49.86,1596.53,Atrasado
+PED0034,2024-04-22,2024-04-28,2024-05-09,speedlog,Sul,Alimentos,46.02,2943.13,entregue
+PED0425,2024-12-27,2024-12-31,2025-01-13,SpeedLog,Sudeste,Farmácia,33.91,1997.23,ATRASADO
+PED0228,2024-09-25,2024-10-02,2024-10-13,LogFast,Nordeste,Móveis,8.66,,ATRASADO
+PED0001,2024-11-23,2024-11-26,2024-11-24,LogFast,Centro-Oeste,Eletrônicos,29.73,143.76,Entregue
+PED0012,2024-12-28,2024-12-30,2025-01-04,TransBrasil,Centro-Oeste,Móveis,14.28,1481.97,Entregue
+PED0238,2024-11-25,2024-11-29,2024-12-13,SpeedLog,Norte,Vestuário,,2911.93,Entregue
+PED0023,2024-05-01,2024-05-05,2024-05-08,speedlog,Norte,Móveis,13.71,2372.75,Extraviado
+PED0105,2024-06-12,2024-06-19,,TransBrasil,Sul,Vestuário,25.68,408.02,Entregue
+PED0297,2024-12-18,2024-12-27,2025-01-09,entregajá,Centro-Oeste,Móveis,39.94,1667.23,Atrasado
+PED0102,2024-12-13,2024-12-17,2024-12-15,LogFast,Sudeste,Móveis,3.83,2346.62,ATRASADO
+PED0080,2024-08-08,2024-08-12,2024-08-14,SpeedLog,Nordeste,Eletrônicos,20.16,2239.02,Entregue no Prazo
+PED0441,2024-06-19,2024-06-27,2024-06-28,LogFast,Norte,Farmácia,36.6,1665.8,Extraviado
+PED0432,2024-04-02,2024-04-04,2024-04-18,LogFast,Nordeste,Farmácia,40.54,2565.69,ATRASADO
+PED0019,2024-06-27,2024-06-30,2024-07-05,EntregaJá,Nordeste,Farmácia,49.2,2430.94,Entregue no Prazo
+PED0177,2024-12-17,2024-12-26,2024-12-30,TransBrasil,Centro-Oeste,Alimentos,17.9,1316.7,Entregue
+PED0232,2024-04-16,2024-04-25,2024-05-03,logfast,Centro-Oeste,Alimentos,7.88,315.74,Entregue
+PED0007,2024-03-11,2024-03-21,2024-04-03,TransBrasil,Sul,Alimentos,30.02,1185.06,Entregue
+PED0133,2024-06-27,2024-06-30,2024-07-03,TransBrasil,Sudeste,Eletrônicos,48.94,1415.86,Atrasado
+PED0040,2024-10-30,2024-11-05,2024-11-13,LogFast,Sul,Alimentos,28.71,2021.16,ATRASADO
+PED0463,2024-08-25,2024-08-29,2024-09-11,speedlog,Norte,Alimentos,23.84,2586.4,Entregue
+PED0047,2024-02-20,2024-02-25,2024-02-29,EntregaJá,,Eletrônicos,8.25,1255.13,Entregue
+PED0357,2024-12-16,2024-12-24,2025-01-01,SpeedLog,Sul,Farmácia,,1926.59,Atrasado
+PED0278,2024-11-01,2024-11-03,2024-11-06,LogFast ,Nordeste,Móveis,2.16,1818.57,Entregue no Prazo
+PED0361,2024-12-02,2024-12-10,2024-12-12,TransBrasil,Centro-Oeste,Alimentos,31.35,1390.46,ATRASADO
+PED0094,2024-08-29,2024-09-02,2024-09-15,SpeedLog,Nordeste,Móveis,41.83,1668.97,Entregue
+PED0377,2024-05-28,2024-06-02,2024-06-05,transbrasil,Nordeste,Alimentos,44.87,1910.32,Atrasado
+PED0204,2024-07-12,2024-07-19,2024-08-03,SpeedLog,Sul,Alimentos,4.15,2545.0,Atrasado
+PED0449,2024-03-08,2024-03-11,2024-03-19,LogFast,Nordeste,Eletrônicos,48.94,1522.67,Entregue
+PED0149,2024-12-18,2024-12-21,,LogFast,Sul,Eletrônicos,17.36,2318.57,entregue
+PED0221,2024-01-30,2024-02-07,2024-02-15,LogFast ,Nordeste,Vestuário,45.39,1243.57,ATRASADO
+PED0070,2024-03-15,2024-03-19,2024-04-03,EntregaJá,Sul,Eletrônicos,18.23,,Entregue
+PED0254,2024-07-10,2024-07-20,2024-08-03,SpeedLog,Nordeste,Farmácia,4.58,333.07,Atrasado
+PED0397,2024-02-14,2024-02-17,,LogFast,Sul,Vestuário,6.05,486.46,Entregue
+PED0168,2024-05-06,2024-05-12,2024-05-11,SpeedLog,Norte,Eletrônicos,38.89,748.99,Entregue
+PED0276,2024-12-03,2024-12-06,2024-12-11,SpeedLog,Sul,Farmácia,20.33,1048.39,Entregue
+PED0043,2024-03-02,2024-03-07,2024-03-15,TransBrasil,Sul,Móveis,37.06,865.67,Entregue
+PED0077,2024-06-07,2024-06-14,2024-06-23,TransBrasil,Sudeste,Móveis,37.18,2916.84,entregue
+PED0321,2024-04-12,2024-04-19,2024-04-21,LogFast,Sul,Farmácia,46.37,,Entregue
+PED0330,2024-11-05,2024-11-14,2024-11-23,LogFast,Sul,Móveis,11.7,1255.34,Entregue
+PED0174,2024-03-22,2024-03-28,2024-03-28,LogFast,Sudeste,Alimentos,31.47,2191.67,Entregue
+PED0273,2024-09-28,2024-10-06,2024-10-11,SpeedLog,Norte,Móveis,13.1,2309.28,Entregue
+PED0492,2024-09-30,2024-10-03,2024-10-10,TransBrasil,Centro-Oeste,Vestuário,43.97,672.01,Entregue
+PED0183,2024-05-12,2024-05-16,2024-05-25,LogFast,Sudeste,Vestuário,40.45,852.34,Entregue
+PED0269,2024-04-17,2024-04-21,2024-05-02,TransBrasil,Sul,Farmácia,,1738.19,Entregue
+PED0352,2024-06-08,2024-06-15,2024-06-19,LogFast,Norte,Farmácia,7.02,2447.91,Entregue
+PED0118,2024-03-16,2024-03-21,2024-03-20,TransBrasil,Norte,Vestuário,21.23,1268.23,Entregue
+PED0392,2024-11-27,2024-11-30,2024-11-28,SpeedLog,Centro-Oeste,Farmácia,1.71,1391.78,ATRASADO
+PED0333,2024-07-17,2024-07-27,2024-07-26,LogFast,Nordeste,Alimentos,8.74,918.54,Atrasado
+PED0454,2024-08-20,2024-08-26,2024-08-24,EntregaJá,Nordeste,Farmácia,6.9,2596.67,ATRASADO
+PED0443,2024-06-12,2024-06-21,2024-07-04,LogFast,Nordeste,Móveis,4.68,1134.42,Extraviado
+PED0356,2024-10-05,2024-10-10,2024-10-13,LogFast,Sudeste,Farmácia,30.01,1009.87,ATRASADO
+PED0087,2024-11-19,2024-11-26,2024-11-26,EntregaJá,Nordeste,Farmácia,43.73,1033.42,Atrasado
+PED0437,2024-06-09,2024-06-16,2024-06-26,LogFast,Sul,Eletrônicos,9.17,2911.27,Atrasado
+PED0076,2024-10-11,2024-10-18,,EntregaJá,Centro-Oeste,Farmácia,33.91,1692.38,Entregue no Prazo
+PED0450,2024-05-14,2024-05-20,2024-06-03,EntregaJá,Sul,Farmácia,42.73,1989.39,ATRASADO
+PED0016,2024-10-11,2024-10-20,2024-10-22,LogFast,Sudeste,Vestuário,3.33,1773.32,Entregue no Prazo
+PED0211,2024-04-13,2024-04-17,,EntregaJá,Sudeste,Alimentos,28.04,1678.56,Entregue
+PED0181,2024-05-22,2024-05-25,2024-06-01,TransBrasil,Centro-Oeste,Vestuário,19.84,1921.17,Entregue
+PED0396,2024-09-26,2024-09-29,2024-10-12,LogFast,Norte,Farmácia,18.72,2036.25,Atrasado
+PED0020,2024-03-09,2024-03-15,2024-03-16,TransBrasil,Centro-Oeste,Móveis,36.02,650.61,Atrasado
+PED0500,2024-04-25,2024-05-03,2024-05-03,LogFast,Sudeste,Eletrônicos,24.26,2433.77,Entregue
+PED0341,2024-02-14,2024-02-23,2024-03-01,SpeedLog,Centro-Oeste,Farmácia,18.02,432.65,Entregue no Prazo
+PED0057,2024-01-08,2024-01-12,2024-01-23,LogFast,Nordeste,Farmácia,34.79,1967.02,Atrasado
+PED0279,2024-01-01,2024-01-05,2024-01-05,EntregaJá,Norte,Farmácia,10.42,95.33,entregue
+PED0484,2024-11-15,2024-11-23,2024-12-03,LogFast,Norte,Vestuário,32.47,2604.56,Entregue
+PED0434,2024-12-17,2024-12-22,2025-01-01,LogFast,Nordeste,Alimentos,24.53,2974.31,Atrasado
+PED0155,2024-06-02,2024-06-09,2024-06-13,SpeedLog,Nordeste,Alimentos,48.4,2356.82,Extraviado
+PED0026,2024-05-10,2024-05-12,2024-05-23,TransBrasil,Nordeste,Alimentos,3.96,2009.5,Atrasado
+PED0266,2024-07-03,2024-07-11,2024-07-24,SpeedLog ,Sudeste,Farmácia,31.86,856.81,Extraviado
+PED0043,2024-03-02,2024-03-07,2024-03-15,TransBrasil,Sul,Móveis,37.06,865.67,Entregue
+PED0313,2024-06-14,2024-06-19,2024-07-04,LogFast,Nordeste,Alimentos,22.65,1221.42,Atrasado
+PED0411,2024-03-26,2024-04-05,2024-04-13,EntregaJá,Nordeste,Vestuário,5.24,,Atrasado
+PED0455,2024-11-04,2024-11-12,2024-11-12,SpeedLog,Sudeste,Eletrônicos,42.69,530.68,entregue
+PED0285,2024-10-21,2024-10-27,2024-11-09,LogFast,Norte,Móveis,37.63,428.33,Atrasado
+PED0127,2024-07-15,2024-07-20,2024-08-01,EntregaJá,Nordeste,Vestuário,34.79,233.27,Entregue
+PED0335,2024-05-08,2024-05-15,2024-05-18,LogFast,Nordeste,Eletrônicos,26.43,1183.06,ATRASADO
+PED0032,2024-05-26,2024-05-31,2024-06-06,EntregaJá,Sul,Móveis,19.46,500.78,Entregue
+PED0114,2024-01-27,2024-02-06,2024-02-10,EntregaJá,Norte,Farmácia,14.35,2967.82,Entregue no Prazo
+PED0256,2024-04-26,2024-05-02,2024-05-13,SpeedLog,Sudeste,Alimentos,33.83,1627.76,Extraviado
+PED0219,2024-11-25,2024-12-01,2024-12-12,SpeedLog,Norte,Vestuário,34.02,2481.72,Atrasado
+PED0415,2024-12-03,2024-12-13,2024-12-12,SpeedLog,Nordeste,Eletrônicos,37.85,2357.99,Entregue
+PED0058,2024-09-06,2024-09-16,2024-09-15,transbrasil,Sul,Eletrônicos,21.98,340.41,Atrasado
+PED0395,2024-06-20,2024-06-25,2024-07-10,TransBrasil,Sul,Vestuário,17.96,838.71,Atrasado
+PED0025,2024-01-15,2024-01-18,2024-01-24,LogFast,Sudeste,Farmácia,22.01,2199.21,Entregue
+PED0018,2024-06-09,2024-06-14,2024-06-20,SpeedLog,Nordeste,Eletrônicos,0.96,1882.42,ATRASADO
+PED0193,2024-04-11,2024-04-19,2024-04-28,LogFast,Sudeste,Eletrônicos,49.86,633.36,Atrasado
+PED0067,2024-08-20,2024-08-27,2024-09-11,SpeedLog,Sudeste,Alimentos,30.97,2820.21,entregue
+PED0287,2024-11-09,2024-11-16,2024-11-25,LogFast,Nordeste,Alimentos,14.34,580.67,Extraviado
+PED0421,2024-04-11,2024-04-18,2024-04-22,TransBrasil,Norte,Alimentos,14.29,2154.81,Atrasado
+PED0095,2024-01-25,2024-01-30,,LogFast,Norte,Farmácia,27.03,1914.27,Entregue
+PED0312,2024-03-26,2024-03-30,2024-04-14,SpeedLog,Centro-Oeste,Alimentos,46.71,2712.33,Entregue no Prazo
+PED0407,2024-07-31,2024-08-04,2024-08-19,SpeedLog,Sul,Móveis,41.7,903.92,Entregue
+PED0024,2024-08-23,2024-08-30,2024-09-06,LogFast,Nordeste,Vestuário,43.29,2902.32,entregue
+PED0272,2024-11-10,2024-11-12,2024-11-27,TransBrasil,Centro-Oeste,Farmácia,41.46,2696.06,Entregue
+PED0300,2024-08-12,2024-08-14,2024-08-19,TransBrasil,,Vestuário,39.39,1520.27,Extraviado
+PED0372,2024-04-04,2024-04-07,2024-04-10,EntregaJá,Norte,Vestuário,38.58,2092.05,Entregue
+PED0006,2024-10-17,2024-10-24,2024-10-28,LogFast,Sul,Vestuário,7.41,2247.72,ATRASADO
+PED0117,2024-02-26,2024-03-05,2024-03-12,LogFast,Nordeste,Farmácia,29.09,2178.13,ATRASADO
+PED0046,2024-06-04,2024-06-07,2024-06-12,TransBrasil,Centro-Oeste,Alimentos,22.8,1356.03,Atrasado
+PED0186,2024-01-27,2024-01-31,2024-02-05,TransBrasil,Norte,Vestuário,38.79,966.56,Entregue
+PED0017,2024-04-05,2024-04-08,2024-04-08,LogFast,Centro-Oeste,Farmácia,2.47,291.85,Atrasado
+PED0475,2024-10-05,2024-10-14,2024-10-23,LogFast,Sudeste,Eletrônicos,27.1,1200.48,Atrasado
+PED0366,2024-05-20,2024-05-26,2024-05-24,LogFast,Norte,Vestuário,40.49,820.7,Entregue
+PED0004,2024-05-28,2024-05-31,2024-06-05,TransBrasil,Sul,Vestuário,18.09,2027.02,Extraviado
+PED0235,2024-08-03,2024-08-07,2024-08-08,LogFast,Sudeste,Alimentos,45.61,1473.89,Entregue
+PED0383,2024-02-15,2024-02-21,2024-03-03,LogFast,Sul,Móveis,32.17,1593.11,Entregue
+PED0061,2024-05-08,2024-05-17,2024-05-24,LogFast,Sul,Alimentos,28.81,1745.7,Entregue
+PED0111,2024-07-23,2024-07-27,2024-08-05,TransBrasil,Sudeste,Vestuário,,465.59,ATRASADO
+PED0408,2024-08-25,2024-08-30,2024-08-28,TransBrasil,Sudeste,Vestuário,21.15,1501.07,ATRASADO
+PED0419,2024-05-25,2024-06-03,2024-06-10,LogFast,Norte,Vestuário,49.26,1312.49,Entregue no Prazo
+PED0030,2024-02-24,2024-03-03,2024-03-08,LogFast,Sudeste,Farmácia,12.84,2552.59,ATRASADO
+PED0275,2024-05-21,2024-05-29,2024-06-02,SpeedLog,Nordeste,Farmácia,27.97,798.64,Entregue
+PED0303,2024-05-09,2024-05-18,2024-05-25,LogFast,Sudeste,Móveis,31.83,-1007.31,Atrasado
+PED0027,2024-06-07,2024-06-15,,SpeedLog,Norte,Alimentos,34.03,2713.28,Atrasado
+PED0008,2024-12-14,2024-12-17,2025-01-01,EntregaJá,Norte,Móveis,22.96,2863.76,Atrasado
+PED0182,2024-05-02,2024-05-04,2024-05-09,TransBrasil,Nordeste,Móveis,6.41,2138.31,Entregue
+PED0465,2024-02-01,2024-02-11,2024-02-09,SpeedLog,Norte,Alimentos,6.29,1886.96,Atrasado
+PED0109,2024-11-15,2024-11-22,2024-11-21,TransBrasil,Sul,Farmácia,21.12,1935.02,Atrasado
+PED0038,2024-02-08,2024-02-13,2024-02-14,LogFast,Centro-Oeste,Eletrônicos,17.69,1313.72,Entregue
+PED0158,2024-07-03,2024-07-13,2024-07-13,TransBrasil,Sul,Farmácia,2.69,2951.64,Extraviado
+PED0479,2024-08-05,2024-08-13,2024-08-13,transbrasil,Sul,Alimentos,4.36,2046.63,ATRASADO
+PED0119,2024-02-01,2024-02-05,2024-02-19,LogFast,Centro-Oeste,Alimentos,16.03,560.89,ATRASADO
+PED0115,2024-06-22,2024-07-02,2024-07-11,LogFast,Sudeste,Eletrônicos,2.43,2155.1,Entregue no Prazo
+PED0267,2024-10-27,2024-10-30,2024-11-13,EntregaJá,,Vestuário,40.95,1067.85,Entregue no Prazo
+PED0176,2024-06-02,2024-06-06,2024-06-16,LogFast,Centro-Oeste,Farmácia,0.92,1967.56,Entregue
+PED0435,2024-05-22,2024-06-01,2024-06-04,LogFast,Sudeste,Eletrônicos,43.05,297.59,ATRASADO
+PED0350,2024-01-08,2024-01-18,2024-02-01,TransBrasil,Nordeste,Móveis,47.19,2421.81,Extraviado
+PED0145,2024-04-01,2024-04-04,2024-04-05,TransBrasil,Nordeste,Vestuário,13.73,1220.84,Entregue no Prazo
+PED0384,2024-09-12,2024-09-15,2024-09-22,EntregaJá,Sudeste,Farmácia,48.85,1875.82,Atrasado
+PED0430,2024-10-01,2024-10-06,2024-10-13,entregajá,Sul,Farmácia,37.27,321.28,entregue
+PED0212,2024-10-27,2024-11-06,2024-11-17,TransBrasil,Sudeste,Farmácia,39.09,2367.95,Entregue
+PED0322,2024-01-12,2024-01-19,2024-01-23,LogFast,,Farmácia,24.41,2203.27,Entregue no Prazo
+PED0491,2024-08-25,2024-08-31,2024-09-03,transbrasil,Centro-Oeste,Vestuário,42.05,1171.45,Atrasado
+PED0457,2024-07-07,2024-07-11,2024-07-22,LogFast ,Norte,Móveis,32.56,2155.22,Extraviado
+PED0142,2024-05-05,2024-05-14,2024-05-29,LogFast,Norte,Alimentos,8.83,2395.18,ATRASADO
+PED0375,2024-07-18,2024-07-24,2024-07-26,LogFast,Centro-Oeste,Alimentos,24.17,1241.54,Entregue
+PED0068,2024-07-04,2024-07-07,2024-07-16,TransBrasil,Norte,Vestuário,9.9,410.37,Entregue
+PED0365,2024-10-15,2024-10-21,2024-10-20,LogFast,Nordeste,Farmácia,1.85,1480.04,Entregue
+PED0169,2024-03-25,2024-03-29,2024-04-02,LogFast,Nordeste,Farmácia,27.17,1004.78,Entregue no Prazo
+PED0010,2024-05-02,2024-05-04,2024-05-09,TransBrasil,Sudeste,Farmácia,38.41,428.75,ATRASADO
+PED0445,2024-09-26,2024-10-04,2024-10-16,LogFast,Sul,Vestuário,14.75,1507.8,Atrasado
+PED0229,2024-01-12,2024-01-22,2024-01-25,TransBrasil,Norte,Vestuário,38.68,,Entregue
+PED0194,2024-03-03,2024-03-05,2024-03-17,TransBrasil,Norte,Eletrônicos,19.45,1308.66,entregue
+PED0082,2024-07-21,2024-07-27,2024-08-04,LogFast,Sudeste,Farmácia,25.74,2722.47,Entregue no Prazo
+PED0110,2024-12-16,2024-12-24,2024-12-31,speedlog,Norte,Alimentos,23.49,1053.57,ATRASADO
+PED0427,2024-11-16,2024-11-23,2024-12-03,TransBrasil,Nordeste,Eletrônicos,33.23,780.46,entregue
+PED0146,2024-12-16,2024-12-19,2024-12-18,TransBrasil,Sudeste,Eletrônicos,35.29,293.92,ATRASADO
+PED0093,2024-01-28,2024-02-05,2024-02-19,EntregaJá,Sul,Eletrônicos,16.27,342.3,Extraviado
+PED0153,2024-12-16,2024-12-24,2024-12-27,LogFast,Sudeste,Móveis,22.02,1292.25,Entregue
+PED0477,2024-07-09,2024-07-15,2024-07-29,EntregaJá,Norte,Vestuário,28.84,65.38,Entregue
+PED0249,2024-08-01,2024-08-08,2024-08-23,transbrasil,Sul,Vestuário,37.88,1662.51,ATRASADO
+PED0084,2024-06-14,2024-06-21,2024-06-23,speedlog,Nordeste,Farmácia,3.28,1546.64,Atrasado
+PED0104,2024-05-13,2024-05-22,2024-05-26,TransBrasil,Sul,Eletrônicos,7.22,268.45,ATRASADO
+PED0166,2024-09-10,2024-09-18,2024-10-01,SpeedLog,Sudeste,Farmácia,2.03,2295.12,Entregue
+PED0164,2024-12-27,2025-01-02,2025-01-02,LogFast,Sudeste,Móveis,18.98,467.01,Atrasado
+PED0200,2024-06-14,2024-06-16,2024-06-14,LogFast,Centro-Oeste,Vestuário,48.05,1152.09,Entregue
+PED0246,2024-09-14,2024-09-24,2024-10-02,LogFast,Centro-Oeste,Farmácia,47.16,2144.86,ATRASADO
+PED0075,2024-12-09,2024-12-12,2024-12-23,EntregaJá,Sudeste,Vestuário,30.22,1087.36,entregue
+PED0317,2024-01-06,2024-01-14,2024-01-13,EntregaJá,Nordeste,Farmácia,35.04,501.93,Entregue
+PED0230,2024-02-29,2024-03-08,2024-03-20,SpeedLog,Sul,Eletrônicos,15.41,2001.91,Entregue
+PED0482,2024-05-30,2024-06-08,2024-06-06,LogFast,Nordeste,Vestuário,11.17,2466.42,Entregue
+PED0120,2024-11-25,2024-12-01,2024-12-14,LogFast,Sul,Vestuário,38.67,2129.46,Atrasado
+PED0385,2024-04-16,2024-04-22,2024-04-21,LogFast,Norte,Móveis,,2771.89,ATRASADO
+PED0426,2024-07-19,2024-07-25,2024-08-07,TransBrasil,Nordeste,Vestuário,3.54,1791.87,Extraviado
+PED0262,2024-08-11,2024-08-17,2024-08-26,LogFast,Norte,Alimentos,18.26,951.14,ATRASADO
+PED0363,2024-09-26,2024-10-02,2024-10-14,transbrasil,Sul,Alimentos,31.72,2008.02,Entregue
+PED0410,2024-03-10,2024-03-17,2024-03-20,TransBrasil,Sudeste,Vestuário,14.94,1934.89,Extraviado
+PED0336,2024-03-28,2024-04-04,2024-04-06,LogFast,Norte,Vestuário,15.82,2317.46,Entregue
+PED0263,2024-03-12,2024-03-22,2024-03-26,EntregaJá,Sudeste,Farmácia,31.77,2447.3,Entregue
+PED0478,2024-11-17,2024-11-27,2024-12-02,EntregaJá,Norte,Farmácia,37.01,360.42,Entregue
+PED0417,2024-03-28,2024-04-07,2024-04-05,LogFast,Norte,Vestuário,35.06,596.12,Entregue no Prazo
+PED0393,2024-08-25,2024-08-27,2024-08-27,SpeedLog,Nordeste,Alimentos,37.77,2109.26,Entregue
+PED0281,2024-09-19,2024-09-25,2024-10-10,TransBrasil,Centro-Oeste,Alimentos,38.61,2284.55,entregue
+PED0037,2024-12-24,2024-12-30,2025-01-08,LogFast,Sul,Vestuário,5.85,125.75,Entregue
+PED0197,2024-08-29,2024-09-08,2024-09-17,TransBrasil,Sul,Móveis,13.69,2458.04,Entregue
+PED0140,2024-09-02,2024-09-07,2024-09-11,SpeedLog,Norte,Alimentos,26.92,1109.82,Atrasado
+PED0374,2024-08-08,2024-08-13,,SpeedLog,Sudeste,Farmácia,,2342.85,Entregue
+PED0490,2024-07-27,2024-08-05,2024-08-05,LogFast,Nordeste,Farmácia,49.27,-2356.97,Entregue
+PED0292,2024-11-30,2024-12-06,2024-12-12,TransBrasil,Nordeste,Farmácia,26.29,1378.35,ATRASADO
+PED0371,2024-05-25,2024-05-31,2024-06-04,transbrasil,Centro-Oeste,Eletrônicos,35.55,403.93,Atrasado
+PED0060,2024-10-25,2024-10-29,2024-11-03,SpeedLog,Norte,Vestuário,34.04,516.03,Entregue
+PED0462,2024-03-10,2024-03-12,2024-03-16,TransBrasil,Sudeste,Móveis,24.32,478.2,Atrasado
+PED0112,2024-03-22,2024-03-29,2024-04-06,LogFast,Norte,Alimentos,44.01,1517.24,Entregue no Prazo
+PED0090,2024-03-24,2024-03-28,2024-03-31,LogFast,Norte,Farmácia,14.6,2258.18,Atrasado
+PED0416,2024-02-16,2024-02-20,2024-02-26,TransBrasil,Centro-Oeste,Móveis,25.49,251.59,Entregue no Prazo
+PED0007,2024-03-11,2024-03-21,2024-04-03,TransBrasil,Sul,Alimentos,30.02,1185.06,Entregue
+PED0370,2024-08-24,2024-08-29,2024-09-02,TransBrasil,Nordeste,Farmácia,1.02,75.0,Entregue
+PED0354,2024-02-27,2024-03-05,2024-03-18,SpeedLog,Centro-Oeste,Farmácia,6.81,353.65,Extraviado
+PED0347,2024-01-20,2024-01-25,2024-01-25,SpeedLog,Sul,Móveis,17.34,1476.24,Entregue no Prazo
+PED0159,2024-01-06,2024-01-09,,LogFast,Norte,Vestuário,19.86,2328.41,Atrasado
+PED0151,2024-11-20,2024-11-24,2024-12-04,EntregaJá,Norte,Vestuário,38.19,351.58,Atrasado
+PED0391,2024-08-28,2024-09-07,2024-09-06,SpeedLog,Norte,Alimentos,,1697.54,Entregue
+PED0039,2024-02-24,2024-03-03,2024-03-12,LogFast,Norte,Móveis,36.82,2898.15,Entregue
+PED0323,2024-01-23,2024-01-29,2024-02-01,TransBrasil,Sudeste,Alimentos,32.91,74.59,Atrasado
+PED0199,2024-09-09,2024-09-19,2024-09-26,LogFast,Centro-Oeste,Móveis,1.49,1460.07,Atrasado
+PED0448,2024-11-02,2024-11-04,2024-11-02,EntregaJá,Nordeste,Móveis,48.42,1700.7,entregue
+PED0147,2024-09-27,2024-09-29,2024-10-04,LogFast,Nordeste,Eletrônicos,46.25,2069.06,ATRASADO
+PED0403,2024-08-14,2024-08-21,2024-08-22,LogFast ,Sudeste,Vestuário,1.73,1871.69,Entregue no Prazo
+PED0148,2024-01-09,2024-01-14,2024-01-16,LogFast,Sul,Farmácia,12.4,2512.22,Atrasado
+PED0315,2024-10-25,2024-10-30,2024-11-04,EntregaJá,Centro-Oeste,Móveis,36.85,2184.56,entregue
+PED0487,2024-02-16,2024-02-19,,TransBrasil,Sudeste,Móveis,15.69,1251.47,Atrasado
+PED0124,2024-01-20,2024-01-24,2024-02-04,LogFast ,,Móveis,46.86,2888.29,entregue
+PED0378,2024-04-08,2024-04-10,2024-04-15,SpeedLog,Norte,Farmácia,48.27,,Atrasado
+PED0097,2024-07-10,2024-07-16,2024-07-14,EntregaJá,Centro-Oeste,Vestuário,7.1,1089.28,Entregue
+PED0144,2024-11-22,2024-12-01,2024-12-14,transbrasil,Sudeste,Farmácia,36.25,1630.43,Entregue
+PED0240,2024-06-04,2024-06-14,2024-06-29,LogFast,Nordeste,Eletrônicos,40.92,2540.74,Extraviado
+PED0405,2024-08-06,2024-08-13,2024-08-23,entregajá,Norte,Farmácia,4.84,2197.17,Atrasado
+PED0098,2024-09-02,2024-09-06,2024-09-08,TransBrasil,Nordeste,Móveis,,638.44,Entregue
+PED0359,2024-10-08,2024-10-10,2024-10-08,LogFast,Nordeste,Eletrônicos,12.14,2121.55,Entregue
+PED0123,2024-03-11,2024-03-13,2024-03-28,LogFast,Norte,Móveis,37.92,897.37,ATRASADO
+PED0184,2024-07-03,2024-07-05,2024-07-18,TransBrasil,Centro-Oeste,Eletrônicos,,1551.03,Entregue
+PED0203,2024-02-15,2024-02-22,2024-03-05,TransBrasil,Nordeste,Vestuário,,2175.22,Entregue
+PED0247,2024-01-07,2024-01-17,2024-01-18,TransBrasil,Sul,Vestuário,37.63,524.76,Entregue
+PED0480,2024-11-21,2024-11-29,2024-12-11,LogFast,Sul,Móveis,25.54,1480.05,entregue
+PED0306,2024-10-04,2024-10-13,2024-10-17,TransBrasil,Nordeste,Farmácia,45.77,1685.83,ATRASADO
+PED0368,2024-01-27,2024-01-31,2024-02-12,SpeedLog,Sul,Alimentos,34.33,1200.71,Entregue no Prazo
+PED0308,2024-03-19,2024-03-25,2024-04-02,SpeedLog,Sudeste,Eletrônicos,41.84,432.83,Entregue no Prazo
+PED0406,2024-08-05,2024-08-13,2024-08-15,TransBrasil,Norte,Farmácia,49.34,245.04,Atrasado
+PED0291,2024-08-16,2024-08-19,2024-08-29,TransBrasil,Sul,Vestuário,21.38,1856.31,Entregue
+PED0126,2024-06-21,2024-06-27,2024-07-01,LogFast,Norte,Farmácia,16.73,-1232.46,entregue
+PED0311,2024-04-28,2024-05-08,2024-05-18,LogFast,Centro-Oeste,Farmácia,21.05,361.27,Entregue
+PED0224,2024-02-06,2024-02-15,2024-02-19,TransBrasil,Nordeste,Alimentos,3.18,2570.01,Entregue no Prazo
+PED0429,2024-10-20,2024-10-23,2024-11-05,TransBrasil,Centro-Oeste,Vestuário,8.75,933.59,ATRASADO
+PED0220,2024-07-10,2024-07-20,2024-07-27,EntregaJá,Nordeste,Vestuário,43.14,820.38,Extraviado
+PED0130,2024-10-01,2024-10-05,2024-10-08,EntregaJá,Centro-Oeste,Alimentos,5.0,1555.61,Atrasado
+PED0439,2024-01-28,2024-02-02,2024-02-08,TransBrasil,Sudeste,Farmácia,43.41,2580.06,Extraviado
+PED0412,2024-06-23,2024-06-27,2024-06-28,LogFast,Centro-Oeste,Farmácia,34.64,2859.86,Atrasado
+PED0337,2024-11-14,2024-11-20,2024-11-18,SpeedLog,Centro-Oeste,Alimentos,12.27,1787.14,Entregue
+PED0387,2024-06-15,2024-06-20,2024-06-21,EntregaJá,Sul,Alimentos,44.62,266.91,entregue
+PED0298,2024-11-26,2024-12-04,2024-12-14,LogFast,Centro-Oeste,Farmácia,40.47,2069.69,Atrasado
+PED0471,2024-03-11,2024-03-14,2024-03-18,SpeedLog,Sul,Alimentos,17.4,1539.82,Entregue
+PED0302,2024-01-18,2024-01-23,2024-02-04,LogFast,Norte,Alimentos,34.23,970.72,Atrasado
+PED0295,2024-10-03,2024-10-09,2024-10-24,SpeedLog,Sul,Farmácia,30.08,1911.59,Entregue no Prazo
+PED0376,2024-12-18,2024-12-27,2024-12-28,TransBrasil,Nordeste,Alimentos,3.23,2991.2,Extraviado
+PED0057,2024-01-08,2024-01-12,2024-01-23,LogFast,Nordeste,Farmácia,34.79,1967.02,Atrasado
+PED0113,2024-01-25,2024-01-27,2024-02-03,SpeedLog,Nordeste,Farmácia,0.9,367.12,ATRASADO
+PED0180,2024-01-08,2024-01-14,2024-01-18,TransBrasil,Centro-Oeste,Vestuário,31.61,1528.09,entregue
+PED0451,2024-05-13,2024-05-17,2024-05-29,SpeedLog,Sudeste,Alimentos,18.15,2141.64,ATRASADO
+PED0348,2024-09-21,2024-09-25,2024-09-29,logfast,Sudeste,Eletrônicos,15.89,179.89,Entregue no Prazo
+PED0339,2024-04-01,2024-04-05,2024-04-12,TransBrasil,Sul,Alimentos,,1112.56,Entregue no Prazo
+PED0494,2024-03-29,2024-04-06,2024-04-21,LogFast,Sudeste,Eletrônicos,27.16,2683.09,Entregue no Prazo
+PED0369,2024-07-14,2024-07-21,2024-08-04,LogFast,Nordeste,Alimentos,30.72,1973.59,Entregue no Prazo
+PED0234,2024-12-05,2024-12-09,2024-12-17,EntregaJá,Sudeste,Vestuário,40.84,589.46,Atrasado
+PED0499,2024-12-14,2024-12-24,2025-01-05,SpeedLog,Sudeste,Vestuário,45.96,1620.61,Atrasado
+PED0461,2024-01-07,2024-01-11,2024-01-24,SpeedLog,Nordeste,Farmácia,40.75,1869.4,ATRASADO
+PED0165,2024-10-02,2024-10-06,2024-10-21,LogFast,Norte,Farmácia,,1109.17,Extraviado
+PED0137,2024-11-25,2024-12-03,2024-12-17,EntregaJá,Norte,Móveis,37.84,1446.88,Atrasado
+PED0198,2024-07-17,2024-07-24,2024-07-27,LogFast,Centro-Oeste,Eletrônicos,35.32,1087.46,Extraviado
+PED0259,2024-04-17,2024-04-24,2024-04-28,SpeedLog,Sul,Móveis,11.43,2512.51,Entregue
+PED0233,2024-05-31,2024-06-06,2024-06-18,TransBrasil,Nordeste,Vestuário,40.18,972.49,Entregue
+PED0116,2024-11-09,2024-11-16,,SpeedLog,Centro-Oeste,Vestuário,25.61,1553.66,Atrasado
+PED0121,2024-05-20,2024-05-26,2024-05-27,TransBrasil,Nordeste,Móveis,14.88,898.51,entregue
+PED0358,2024-10-22,2024-10-31,2024-11-04,LogFast,Norte,Vestuário,49.52,1769.04,Atrasado
+PED0225,2024-08-22,2024-08-26,2024-09-03,LogFast,Sul,Vestuário,31.91,63.9,Extraviado
+PED0413,2024-02-09,2024-02-12,,TransBrasil,Sul,Alimentos,44.54,1813.06,Extraviado
+PED0355,2024-09-29,2024-10-08,2024-10-18,TransBrasil,Sul,Alimentos,19.5,1055.11,Entregue no Prazo
+PED0128,2024-12-26,2025-01-01,2025-01-02,LogFast,Sul,Móveis,24.17,1392.19,Atrasado
+PED0286,2024-12-17,2024-12-21,2025-01-02,TransBrasil,Sudeste,Móveis,19.28,347.21,Entregue
+PED0422,2024-08-31,2024-09-08,2024-09-21,TransBrasil,Sudeste,Vestuário,24.72,,Entregue
+PED0108,2024-04-25,2024-05-02,2024-05-16,EntregaJá,Nordeste,Móveis,31.44,1862.56,Entregue no Prazo
+PED0401,2024-06-11,2024-06-15,,EntregaJá,Nordeste,Vestuário,7.82,1372.87,Entregue
+PED0334,2024-02-16,2024-02-26,2024-02-27,LogFast,Sul,Alimentos,20.97,1380.11,Entregue no Prazo
+PED0134,2024-03-20,2024-03-26,2024-03-30,LogFast ,Centro-Oeste,Eletrônicos,12.41,248.51,entregue
+PED0497,2024-05-22,2024-06-01,2024-06-14,LogFast,Sudeste,Farmácia,6.85,241.9,Entregue
+PED0045,2024-10-20,2024-10-26,2024-11-08,SpeedLog,Nordeste,Alimentos,6.15,242.76,Entregue
+PED0473,2024-02-13,2024-02-20,2024-02-28,SpeedLog,Norte,Eletrônicos,33.18,1942.32,Entregue
+PED0066,2024-10-14,2024-10-21,2024-10-26,logfast,Norte,Eletrônicos,7.42,2841.47,Atrasado
+PED0284,2024-11-12,2024-11-19,2024-11-21,TransBrasil,Centro-Oeste,Eletrônicos,,1647.35,ATRASADO
+PED0086,2024-06-24,2024-06-27,2024-07-11,LogFast,Norte,Farmácia,26.38,518.3,ATRASADO
+PED0243,2024-12-03,2024-12-13,2024-12-15,speedlog,Norte,Farmácia,24.41,1549.58,Entregue no Prazo
+PED0187,2024-11-14,2024-11-19,2024-12-01,EntregaJá,Centro-Oeste,Móveis,,-2800.57,Atrasado
+PED0394,2024-06-20,2024-06-22,2024-07-06,LogFast,Nordeste,Alimentos,31.15,1128.43,entregue
+PED0160,2024-07-31,2024-08-03,2024-08-04,LogFast,Sul,Farmácia,24.4,1454.68,ATRASADO
+PED0013,2024-08-30,2024-09-07,2024-09-11,TransBrasil,Norte,Alimentos,43.26,209.81,entregue
+PED0036,2024-10-03,2024-10-05,2024-10-14,LogFast,Sudeste,Móveis,10.37,110.12,Entregue
+PED0029,2024-04-11,2024-04-15,2024-04-13,TransBrasil,Norte,Alimentos,44.36,1748.23,Entregue
+PED0171,2024-11-17,2024-11-25,2024-12-05,speedlog,Norte,Farmácia,37.62,2099.38,Entregue
+PED0143,2024-11-24,2024-11-26,2024-12-10,TransBrasil,Sudeste,Alimentos,7.31,1910.57,Entregue
+PED0409,2024-02-04,2024-02-11,2024-02-24,TransBrasil,Sudeste,Vestuário,25.87,1747.03,ATRASADO
+PED0418,2024-09-20,2024-09-25,2024-10-06,TransBrasil,Sudeste,Farmácia,7.23,2298.71,ATRASADO
+PED0222,2024-04-23,2024-05-03,2024-05-16,LogFast,Centro-Oeste,Móveis,15.04,1438.8,Entregue
+PED0096,2024-10-19,2024-10-27,2024-10-30,LogFast,Sudeste,Farmácia,27.43,,Extraviado
+PED0052,2024-01-01,2024-01-11,2024-01-23,speedlog,Norte,Eletrônicos,10.58,1670.2,ATRASADO
+PED0241,2024-08-19,2024-08-22,2024-08-23,LogFast,Centro-Oeste,Farmácia,19.01,363.65,Atrasado
+PED0382,2024-07-31,2024-08-04,2024-08-13,TransBrasil,Sul,Eletrônicos,39.66,-1914.97,Entregue
+PED0389,2024-06-24,2024-06-29,2024-07-06,TransBrasil,Centro-Oeste,Farmácia,42.82,305.1,Entregue
+PED0179,2024-10-31,2024-11-03,2024-11-17,TransBrasil,Norte,Farmácia,21.33,1661.75,Entregue
+PED0042,2024-01-09,2024-01-12,2024-01-19,LogFast,Norte,Farmácia,26.78,1305.24,Extraviado
+PED0447,2024-06-14,2024-06-22,2024-06-26,LogFast,Sudeste,Eletrônicos,28.07,203.73,Atrasado
+PED0398,2024-12-15,2024-12-25,2024-12-27,SpeedLog,Nordeste,Móveis,3.62,2621.79,Entregue
+PED0207,2024-02-14,2024-02-20,2024-03-04,LogFast,Sudeste,Alimentos,42.27,959.64,Atrasado
+PED0283,2024-06-24,2024-06-27,2024-07-12,LogFast,Sul,Móveis,25.2,639.02,Atrasado
+PED0255,2024-11-18,2024-11-23,2024-12-04,TransBrasil,Sudeste,Móveis,,2164.76,entregue
+PED0423,2024-01-14,2024-01-18,2024-01-28,TransBrasil,Sudeste,Farmácia,38.49,2388.56,Entregue
+PED0005,2024-05-05,2024-05-09,2024-05-21,SpeedLog,Sul,Vestuário,42.22,,Entregue no Prazo
+PED0257,2024-02-07,2024-02-14,2024-02-28,TransBrasil,Nordeste,Alimentos,,2475.26,Entregue
+PED0481,2024-08-21,2024-08-30,2024-08-29,LogFast,Centro-Oeste,Alimentos,5.96,1140.28,Entregue
+PED0101,2024-11-04,2024-11-12,2024-11-15,LogFast,Centro-Oeste,Alimentos,14.09,2941.08,Extraviado
+PED0227,2024-12-12,2024-12-14,2024-12-19,LogFast,Sudeste,Alimentos,25.42,,Entregue
+PED0438,2024-02-27,2024-03-05,2024-03-20,SpeedLog,Sul,Vestuário,24.02,1134.83,Atrasado
+PED0214,2024-06-04,2024-06-10,2024-06-16,SpeedLog,Sul,Vestuário,48.72,1357.18,Atrasado
+PED0433,2024-08-24,2024-08-28,2024-09-02,LogFast,Norte,Vestuário,43.08,2737.86,entregue
+PED0172,2024-02-17,2024-02-26,2024-03-06,TransBrasil,Sul,Alimentos,13.79,2493.61,entregue
+PED0099,2024-05-09,2024-05-11,2024-05-15,EntregaJá,Nordeste,Eletrônicos,40.07,1339.01,Extraviado
+PED0293,2024-12-24,2024-12-27,2024-12-31,LogFast,Centro-Oeste,Eletrônicos,1.81,1221.19,ATRASADO
+PED0216,2024-04-12,2024-04-14,2024-04-19,TransBrasil,,Vestuário,41.26,1540.12,Atrasado
+PED0062,2024-10-16,2024-10-18,2024-10-31,EntregaJá,Sul,Móveis,31.23,2049.41,Extraviado
+PED0048,2024-08-20,2024-08-23,2024-08-28,EntregaJá,Norte,Eletrônicos,27.46,1960.52,Atrasado
+PED0033,2024-08-03,2024-08-11,2024-08-09,TransBrasil ,Nordeste,Alimentos,42.75,2862.62,Extraviado
+PED0268,2024-04-27,2024-04-30,2024-05-14,LogFast,Nordeste,Farmácia,36.01,399.07,Entregue
+PED0328,2024-03-15,2024-03-19,2024-03-27,TransBrasil,Sul,Vestuário,,479.29,Entregue
+PED0201,2024-03-21,2024-03-29,2024-04-11,LogFast,Centro-Oeste,Vestuário,11.55,1787.4,Entregue no Prazo
+PED0458,2024-02-10,2024-02-19,2024-02-26,LogFast,Sul,Farmácia,21.67,1727.18,Atrasado
+PED0028,2024-08-08,2024-08-15,2024-08-27,SpeedLog,Sul,Eletrônicos,14.55,2008.37,ATRASADO
+PED0400,2024-01-25,2024-01-29,2024-02-07,EntregaJá,Centro-Oeste,Vestuário,9.52,567.31,Entregue
+PED0231,2024-02-23,2024-03-04,2024-03-05,EntregaJá,Centro-Oeste,Móveis,39.01,2502.92,Atrasado
+PED0261,2024-06-11,2024-06-20,2024-07-02,EntregaJá,Centro-Oeste,Farmácia,18.54,,Entregue
+PED0379,2024-07-26,2024-07-29,2024-08-02,LogFast,,Farmácia,12.03,262.5,Entregue no Prazo
+PED0289,2024-06-02,2024-06-08,2024-06-23,transbrasil,Sudeste,Móveis,40.78,1455.79,Entregue
+PED0163,2024-10-01,2024-10-05,2024-10-14,EntregaJá,Centro-Oeste,Vestuário,30.05,1853.36,ATRASADO
+PED0098,2024-09-02,2024-09-06,2024-09-08,TransBrasil,Nordeste,Móveis,,638.44,Entregue
+PED0139,2024-12-10,2024-12-12,2024-12-12,LogFast,Sul,Alimentos,10.84,2725.75,Entregue no Prazo
+PED0063,2024-11-26,2024-11-28,2024-12-05,speedlog,Sudeste,Vestuário,16.67,1275.73,Entregue
+PED0136,2024-05-01,2024-05-07,2024-05-09,LogFast,Sudeste,Farmácia,47.45,2645.16,Atrasado
+PED0129,2024-12-06,2024-12-11,2024-12-16,LogFast,Centro-Oeste,Alimentos,26.64,1117.27,Entregue
+PED0489,2024-02-01,2024-02-08,2024-02-20,TransBrasil,Sul,Eletrônicos,13.82,2892.25,entregue
+PED0009,2024-11-16,2024-11-22,2024-12-06,TransBrasil,Centro-Oeste,Farmácia,45.97,1816.89,Entregue
+PED0327,2024-08-06,2024-08-12,2024-08-20,SpeedLog,Centro-Oeste,Farmácia,34.36,646.82,Entregue
+PED0476,2024-09-18,2024-09-28,2024-10-05,TransBrasil,Sudeste,Farmácia,29.83,761.95,Entregue
+PED0065,2024-10-12,2024-10-19,,speedlog,Nordeste,Vestuário,29.44,2476.13,ATRASADO
+PED0301,2024-03-15,2024-03-17,2024-03-23,speedlog,Nordeste,Alimentos,41.5,409.79,Atrasado
+PED0015,2024-01-08,2024-01-11,2024-01-16,LogFast,Sudeste,Móveis,19.26,2956.66,entregue
+PED0157,2024-06-04,2024-06-09,2024-06-15,LogFast,Sudeste,Alimentos,49.54,1463.74,entregue
+PED0041,2024-05-12,2024-05-19,2024-05-25,TransBrasil,Centro-Oeste,Móveis,4.74,2174.22,Entregue
+PED0380,2024-05-04,2024-05-08,2024-05-06,LogFast,Norte,Farmácia,8.95,1793.58,Entregue
+PED0472,2024-03-18,2024-03-28,2024-04-08,LogFast,,Farmácia,,1117.23,entregue
+PED0488,2024-07-18,2024-07-21,2024-07-29,LogFast,Sudeste,Eletrônicos,10.53,2268.79,entregue
+PED0217,2024-03-31,2024-04-09,2024-04-24,EntregaJá,Sudeste,Vestuário,1.86,196.47,Atrasado
+PED0280,2024-10-25,2024-11-01,2024-11-10,EntregaJá,Norte,Farmácia,0.73,566.35,ATRASADO
+PED0466,2024-08-28,2024-09-04,2024-09-16,LogFast,Centro-Oeste,Alimentos,6.99,915.51,Extraviado
+PED0442,2024-08-15,2024-08-19,2024-08-17,SpeedLog,Sudeste,Móveis,12.86,2155.01,Entregue
+PED0338,2024-10-07,2024-10-13,2024-10-28,logfast,Sudeste,Móveis,42.76,2017.64,Extraviado
+PED0237,2024-12-08,2024-12-15,2024-12-29,TransBrasil,Sul,Alimentos,17.61,2045.07,entregue
+PED0208,2024-04-04,2024-04-11,2024-04-21,EntregaJá ,Norte,Vestuário,11.7,842.26,ATRASADO
+PED0213,2024-10-19,2024-10-28,2024-10-27,LogFast,Sudeste,Alimentos,44.53,1027.91,entregue
+PED0296,2024-06-26,2024-07-05,2024-07-20,LogFast,Norte,Vestuário,8.21,81.14,Extraviado
+PED0469,2024-01-24,2024-02-03,2024-02-09,LogFast,Sudeste,Alimentos,40.05,2889.81,Entregue
+PED0252,2024-07-31,2024-08-10,2024-08-25,SpeedLog,Nordeste,Vestuário,18.36,694.41,Atrasado
+PED0031,2024-08-14,2024-08-24,2024-09-04,TransBrasil,Norte,Vestuário,37.71,2527.6,ATRASADO
+PED0470,2024-02-22,2024-03-03,2024-03-02,TransBrasil,Nordeste,Móveis,36.55,2139.08,Atrasado
+PED0304,2024-01-22,2024-01-31,2024-02-02,EntregaJá,Sudeste,Farmácia,17.25,2910.47,ATRASADO
+PED0351,2024-01-26,2024-01-30,2024-01-28,SpeedLog,Sudeste,Eletrônicos,21.61,578.0,entregue
+PED0270,2024-10-15,2024-10-17,2024-10-24,TransBrasil,Norte,Móveis,11.36,1261.76,ATRASADO
+PED0202,2024-12-25,2025-01-02,2025-01-01,LogFast,Centro-Oeste,Eletrônicos,46.87,464.9,Atrasado
+PED0162,2024-12-02,2024-12-10,2024-12-20,TransBrasil,Centro-Oeste,Alimentos,19.75,2128.97,ATRASADO
+PED0044,2024-05-31,2024-06-05,2024-06-14,LogFast,Nordeste,Eletrônicos,48.73,1682.41,Entregue
+PED0218,2024-04-15,2024-04-21,2024-05-02,transbrasil,Norte,Móveis,,1823.37,Entregue
+PED0402,2024-03-15,2024-03-24,2024-04-01,logfast,Nordeste,Vestuário,23.96,904.99,Entregue no Prazo
+PED0191,2024-08-19,2024-08-25,2024-09-06,EntregaJá,Centro-Oeste,Eletrônicos,11.14,2576.89,Atrasado
+PED0310,2024-11-23,2024-11-25,2024-12-04,TransBrasil,Sudeste,Farmácia,13.66,169.93,Extraviado
+PED0260,2024-10-08,2024-10-17,2024-11-01,TransBrasil,Sul,Farmácia,24.62,1026.01,Entregue
+PED0106,2024-07-07,2024-07-16,2024-07-31,LogFast,Norte,Alimentos,26.52,2319.04,Atrasado
+PED0054,2024-09-04,2024-09-13,2024-09-18,SpeedLog,Sul,Eletrônicos,14.17,2380.52,Entregue no Prazo
+PED0390,2024-05-22,2024-05-24,2024-06-04,LogFast,,Móveis,44.65,1795.73,entregue
+PED0002,2024-12-25,2025-01-04,2025-01-15,LogFast,Sul,Alimentos,17.34,508.66,Entregue
+PED0453,2024-09-12,2024-09-15,2024-09-23,TransBrasil,Norte,Vestuário,29.72,2856.1,Entregue
+PED0495,2024-11-03,2024-11-10,2024-11-20,LogFast,Sudeste,Alimentos,,619.32,Entregue
+PED0050,2024-04-27,2024-04-29,2024-05-05,transbrasil,Centro-Oeste,Alimentos,45.85,585.39,ATRASADO
+PED0420,2024-01-07,2024-01-16,2024-01-17,SpeedLog,Sudeste,Móveis,20.04,2100.36,Entregue
+PED0081,2024-07-26,2024-08-03,2024-08-10,TransBrasil,Centro-Oeste,Alimentos,41.69,2763.32,Entregue
+PED0206,2024-06-18,2024-06-23,2024-06-27,SpeedLog,Nordeste,Vestuário,15.22,-332.95,Entregue no Prazo
+PED0035,2024-08-07,2024-08-11,2024-08-23,logfast,Norte,Vestuário,17.21,2644.94,Atrasado
+PED0431,2024-08-31,2024-09-08,2024-09-12,EntregaJá,Centro-Oeste,Vestuário,21.93,1642.85,Atrasado
+PED0264,2024-10-03,2024-10-12,2024-10-14,EntregaJá,Sul,Alimentos,25.31,,Atrasado
+PED0428,2024-06-21,2024-06-25,2024-06-23,TransBrasil,Centro-Oeste,Farmácia,45.12,836.53,entregue
+PED0367,2024-02-13,2024-02-17,2024-02-19,SpeedLog,Sul,Alimentos,36.44,543.49,entregue
+PED0092,2024-10-10,2024-10-13,2024-10-27,TransBrasil,Norte,Farmácia,7.79,1340.54,Atrasado
+PED0340,2024-08-06,2024-08-16,2024-08-16,EntregaJá,Nordeste,Farmácia,20.98,669.04,Atrasado
+PED0486,2024-04-15,2024-04-20,2024-05-02,TransBrasil,,Eletrônicos,24.83,2804.85,entregue
+PED0053,2024-11-07,2024-11-12,2024-11-15,EntregaJá,Sul,Eletrônicos,23.34,396.53,Entregue
+PED0346,2024-10-31,2024-11-03,2024-11-10,LogFast,Norte,Eletrônicos,25.1,751.04,Atrasado
+PED0265,2024-12-16,2024-12-20,2025-01-03,LogFast,Norte,Vestuário,2.5,2296.34,Entregue
+PED0242,2024-05-10,2024-05-15,2024-05-19,TransBrasil,Sul,Vestuário,5.83,1272.69,ATRASADO
+PED0014,2024-02-25,2024-03-01,2024-03-05,LogFast,Nordeste,Alimentos,12.87,2773.63,Entregue
+PED0316,2024-02-18,2024-02-24,2024-02-23,LogFast,Nordeste,Vestuário,44.05,1331.2,Entregue
+PED0089,2024-09-05,2024-09-10,2024-09-15,LogFast,Centro-Oeste,Farmácia,,2656.86,Entregue
+PED0388,2024-04-01,2024-04-09,2024-04-18,LogFast,Nordeste,Móveis,17.13,144.68,Extraviado
+PED0274,2024-01-03,2024-01-05,2024-01-19,TransBrasil,Nordeste,Alimentos,18.43,506.6,Atrasado
+PED0167,2024-09-10,2024-09-20,2024-10-04,TransBrasil,Nordeste,Farmácia,41.22,172.75,Entregue no Prazo
+PED0329,2024-11-22,2024-11-28,2024-11-30,LogFast,Centro-Oeste,Farmácia,30.81,,Atrasado
+PED0067,2024-08-20,2024-08-27,2024-09-11,SpeedLog,Sudeste,Alimentos,30.97,2820.21,entregue
+PED0135,2024-01-23,2024-01-31,2024-02-12,LogFast,Sul,Farmácia,49.68,740.78,Entregue
+PED0307,2024-01-01,2024-01-11,2024-01-21,LogFast ,Centro-Oeste,Móveis,16.37,236.86,Extraviado
+PED0493,2024-12-28,2025-01-06,,LogFast,Norte,Farmácia,16.76,-2746.35,Atrasado
+PED0320,2024-02-27,2024-03-06,2024-03-17,EntregaJá,Nordeste,Móveis,49.39,1867.85,Entregue
+PED0244,2024-07-17,2024-07-24,2024-08-07,SpeedLog,Nordeste,Alimentos,48.2,2912.95,Atrasado
+PED0055,2024-06-01,2024-06-10,2024-06-12,SpeedLog,Centro-Oeste,Alimentos,23.04,999.24,Entregue no Prazo
+PED0364,2024-06-24,2024-07-04,2024-07-02,SpeedLog,Norte,Vestuário,48.05,,Extraviado
+PED0051,2024-06-19,2024-06-26,2024-06-27,LogFast,Norte,Farmácia,2.32,309.78,Atrasado
+PED0468,2024-01-25,2024-01-27,2024-02-05,EntregaJá,Sudeste,Eletrônicos,17.22,386.21,Entregue no Prazo
+PED0175,2024-02-09,2024-02-13,2024-02-18,TransBrasil ,Sudeste,Alimentos,34.85,1459.22,Extraviado
+PED0446,2024-12-12,2024-12-17,,LogFast,Nordeste,Móveis,31.08,2726.62,Atrasado
+PED0190,2024-06-10,2024-06-18,2024-06-26,EntregaJá,Sul,Farmácia,5.89,361.69,Atrasado
+PED0080,2024-08-08,2024-08-12,2024-08-14,SpeedLog,Nordeste,Eletrônicos,20.16,2239.02,Entregue no Prazo
+PED0464,2024-01-05,2024-01-08,2024-01-19,SpeedLog,Nordeste,Eletrônicos,24.63,1484.0,Entregue no Prazo
+PED0188,2024-06-20,2024-06-22,2024-07-02,LogFast,Sul,Alimentos,24.86,226.69,Entregue no Prazo
+PED0170,2024-12-13,2024-12-16,2024-12-18,SpeedLog,Sul,Móveis,7.74,1000.19,Entregue
+PED0059,2024-01-24,2024-01-31,2024-01-30,EntregaJá,Centro-Oeste,Alimentos,28.51,2387.93,Atrasado
+PED0049,2024-10-18,2024-10-24,2024-11-05,TransBrasil,Nordeste,Farmácia,27.23,1341.39,entregue
+PED0345,2024-10-11,2024-10-21,2024-10-19,LogFast,Sudeste,Móveis,14.38,141.96,Extraviado
+PED0236,2024-12-16,2024-12-20,2025-01-02,SpeedLog,Sudeste,Vestuário,32.92,86.46,Entregue
+PED0253,2024-01-05,2024-01-08,,SpeedLog,Sudeste,Vestuário,19.38,2398.81,Atrasado
+PED0022,2024-07-08,2024-07-18,2024-07-20,SpeedLog,Nordeste,Móveis,34.26,2017.45,Entregue
+PED0314,2024-06-03,2024-06-05,2024-06-12,LogFast,Centro-Oeste,Farmácia,28.04,,Atrasado
+PED0460,2024-08-20,2024-08-29,,EntregaJá,Sul,Móveis,4.37,2947.45,Entregue
+PED0161,2024-02-28,2024-03-01,2024-03-09,LogFast,Centro-Oeste,Móveis,27.82,1026.42,Atrasado
+PED0277,2024-01-03,2024-01-06,2024-01-08,SpeedLog,Nordeste,Móveis,18.86,1846.64,Entregue
+PED0444,2024-01-12,2024-01-22,2024-01-27,TransBrasil,Sudeste,Alimentos,31.09,-1821.16,Entregue
+PED0192,2024-06-02,2024-06-08,2024-06-11,TransBrasil,Centro-Oeste,Móveis,5.19,350.63,Entregue no Prazo
+PED0386,2024-08-20,2024-08-22,2024-08-23,logfast,Sudeste,Alimentos,25.99,259.04,Entregue
+PED0294,2024-07-18,2024-07-24,2024-07-29,LogFast,Sul,Farmácia,42.01,134.29,Entregue
+PED0414,2024-04-23,2024-04-27,2024-04-29,LogFast,Sudeste,Alimentos,34.7,2362.89,Entregue
+PED0344,2024-12-10,2024-12-19,2025-01-01,TransBrasil,Centro-Oeste,Vestuário,23.39,2451.79,ATRASADO
+PED0258,2024-10-06,2024-10-12,2024-10-14,EntregaJá,Sudeste,Farmácia,,467.05,Extraviado
+PED0309,2024-07-17,2024-07-26,2024-08-09,TransBrasil,Sul,Farmácia,36.03,88.6,Extraviado
+PED0150,2024-08-18,2024-08-27,2024-09-01,EntregaJá,Centro-Oeste,Alimentos,4.74,1874.92,Entregue
+PED0131,2024-08-24,2024-08-30,2024-08-28,SpeedLog ,Centro-Oeste,Eletrônicos,2.74,1066.36,Atrasado
+PED0152,2024-02-15,2024-02-22,2024-03-08,TransBrasil,Sudeste,Vestuário,20.98,2348.55,entregue
+PED0360,2024-12-05,2024-12-09,2024-12-22,LogFast,Norte,Móveis,14.78,,Extraviado
+PED0100,2024-12-20,2024-12-29,2025-01-07,TransBrasil,Sudeste,Alimentos,30.32,2475.91,entregue
+PED0373,2024-02-01,2024-02-09,2024-02-19,EntregaJá,Sul,Alimentos,3.94,2939.29,Atrasado
+PED0088,2024-07-19,2024-07-23,2024-07-23,EntregaJá,Sul,Farmácia,5.13,,Extraviado
+PED0459,2024-08-25,2024-08-31,2024-09-09,EntregaJá,Sudeste,Alimentos,9.39,587.51,Entregue
+PED0331,2024-04-13,2024-04-18,2024-04-18,LogFast,Nordeste,Alimentos,44.44,1311.29,ATRASADO
+PED0215,2024-04-18,2024-04-26,,TransBrasil,Sul,Eletrônicos,15.9,1545.05,Entregue no Prazo
+PED0467,2024-08-29,2024-09-02,2024-09-06,EntregaJá,Sul,Móveis,10.37,1836.96,ATRASADO
+PED0122,2024-04-13,2024-04-23,2024-04-29,TransBrasil,Sul,Eletrônicos,33.66,1616.57,Atrasado
+PED0013,2024-08-30,2024-09-07,2024-09-11,TransBrasil,Norte,Alimentos,43.26,209.81,entregue
+PED0021,2024-02-17,2024-02-25,2024-03-02,transbrasil,Sul,Alimentos,,1311.68,Atrasado
+PED0189,2024-09-23,2024-10-01,2024-10-10,SpeedLog,Centro-Oeste,Móveis,32.04,1213.34,Entregue
+PED0072,2024-01-16,2024-01-18,2024-01-31,SpeedLog,Sudeste,Eletrônicos,16.44,487.58,ATRASADO
+PED0107,2024-12-14,2024-12-24,2025-01-02,LogFast,Sul,Alimentos,25.39,2611.22,Entregue
+PED0271,2024-03-26,2024-04-02,2024-04-14,TransBrasil,Sul,Eletrônicos,1.32,1592.0,entregue
+PED0349,2024-12-03,2024-12-09,2024-12-07,TransBrasil,Nordeste,Móveis,10.03,866.12,Atrasado
+PED0436,2024-12-02,2024-12-05,2024-12-15,LogFast,Sudeste,Farmácia,33.38,1762.24,Entregue no Prazo
+PED0103,2024-07-08,2024-07-15,2024-07-27,TransBrasil,Nordeste,Vestuário,12.86,384.67,entregue
